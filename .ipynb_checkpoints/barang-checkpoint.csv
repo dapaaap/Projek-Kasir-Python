@@ -1,0 +1,16 @@
+kode,nama,harga,stok,kategori
+B001,Beras 5kg,65000,50,Sembako
+B002,Minyak Goreng 2L,35000,30,Minyak
+B003,Gula Pasir 1kg,16000,80,Sembako
+B004,Indomie Goreng,3500,200,Makanan
+B005,Aqua Galon,20000,15,Minuman
+B006,Teh Pucuk 350ml,4000,100,Minuman
+B007,Sabun Colek,8000,60,Kebersihan
+B008,Shampoo Sachet,1500,150,Kebersihan
+B009,Telur Ayam 1kg,28000,40,Protein
+B010,Susu Ultra 1L,22000,35,Minuman
+B011,Kopi Kapal Api,2500,120,Minuman
+B012,Roti Tawar,15000,25,Makanan
+B013,Sosis SoNice,45000,20,Protein
+B014,Keju Kraft,38000,15,Protein
+B015,Tepung Terigu,12000,55,Sembako

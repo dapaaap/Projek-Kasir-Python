@@ -1,0 +1,16 @@
+kode,nama,harga,stok,kategori
+DAP1,Beras 5kg,65000,50,Sembako
+DAP2,Minyak Goreng 2L,35000,30,Minyak
+DAP3,Gula Pasir 1kg,16000,80,Sembako
+DAP4,Indomie Goreng,3500,200,Makanan
+DAP5,Aqua Galon,20000,15,Minuman
+DAP6,Teh Pucuk 350ml,4000,100,Minuman
+DAP7,Sabun Colek,8000,60,Kebersihan
+DAP8,Shampoo Sachet,1500,150,Kebersihan
+DAP9,Telur Ayam 1kg,28000,40,Protein
+DAP10,Susu Ultra 1L,22000,35,Minuman
+DAP11,Kopi Kapal Api,2500,120,Minuman
+DAP12,Roti Tawar,15000,25,Makanan
+DAP13,Sosis SoNice,45000,20,Protein
+DAP14,Keju Kraft,38000,15,Protein
+DAP15,Tepung Terigu,12000,55,Sembako
